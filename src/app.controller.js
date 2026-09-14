@@ -1,5 +1,3 @@
-
-
 import connectDB from "../DB/connection.js";
 import authRouter from "./auth/auth.router.js";
 import categoryRouter from "./category/category.router.js";
@@ -12,7 +10,13 @@ import cors from "cors";
 export const bootstrap = async (express, app) => {
   app.use(
     cors({
-      origin: "http://localhost:3001",
+      origin: [
+        "http://localhost:3000",
+        "http://localhost:3001",
+        "http://localhost:5173",
+        "https://e-commerce-flax-xi.vercel.app",
+      ],
+
       methods: ["GET", "POST", "PUT", "PATCH", "DELETE"],
       credentials: true,
     }),

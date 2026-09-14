@@ -51,7 +51,7 @@ export const createCategory = asyncHandler(async (req, res, next) => {
 export const getAllCategories = asyncHandler(async (req, res, next) => {
   const categories = await Category.find().populate(
     "createdBy",
-    "full_name email"
+    "full_name email",
   );
 
   return res.status(200).json({
