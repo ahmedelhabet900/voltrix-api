@@ -1,3 +1,7 @@
+![Voltrix storefront](docs/preview.png)
+
+*Storefront hero. The catalogue pages are built but not wired to live product data yet.*
+
 # Voltrix API
 
 The REST API behind the [Voltrix store](https://e-commerce-flax-xi.vercel.app): authentication, catalog, cart and orders.
